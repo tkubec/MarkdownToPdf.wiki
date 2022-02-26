@@ -2,7 +2,7 @@ Attributes are special fields in the markdown document, that can affect the styl
 
 An attribute field is enclosed in curly brackets and can contain a style name, an element id and a key or key=value pairs, all separated by space, like this `{.styleName #idName align=right}`.
 
-For element types, see [Element reference](element-referenece).
+For element types, see [Element reference](element-reference).
 
 ## Leaf block attributes
 
