@@ -1,5 +1,3 @@
-# Page Setup
-
 Page setup, such as setup of margins, page size, can be achieved via fluent styling methods of `MarkdownToPdf` class. E.g.
 
 ```csharp
