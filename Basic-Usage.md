@@ -1,10 +1,12 @@
 The basic usage is pretty straightforward:
 
+
 - create an instance of `MarkdownToPdf`
-- optionally set-up the [page layout](pagesetup.md)
-- optionally modify or add [styles](styles.md)
+- optionally set-up the [page layout](Page-Setup)
+- optionally modify or add [styles](styles)
 - add the markdown text
 - save
+
 
 E.g.:
 
