@@ -1,6 +1,6 @@
 For the very basic usage, please read:
 
-- [Basic Usage](conversion.md)
+- [Basic Usage](wiki/Basic-Usage)
 - [Page Setup](pagesetup.md)
 
 In order to be able to use styles, please read:
