@@ -1,5 +1,3 @@
-# MarkdownToPdf Library
-
 For the very basic usage, please read:
 
 - [Basic Usage](conversion.md)
