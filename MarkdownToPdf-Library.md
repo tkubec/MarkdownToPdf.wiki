@@ -7,6 +7,6 @@ In order to be able to use styles, please read:
 
 - [Styling](styling)
 - [Styles](styles)
-- [Attributes](special-attributes)
+- [Attributes](attributes)
 
-For more complete info, read the rest of articles and see the **examples**.
+For more complete info, read the rest of articles and see the [examples*](https://github.com/tkubec/MarkdownToPdf/tree/master/Tests/Examples).
