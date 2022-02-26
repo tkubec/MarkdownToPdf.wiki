@@ -8,7 +8,7 @@ Styling an element via a style requires two steps:
 
 
 ## Definition of a style
-A style is a collection of styling properties like color, indentation, font, etc. Not all properties can be used for all elements. In such a case, they are ignored. For details, see [Element reference](elements.md). Any style can be bound to multiple element types, but each element can use one style only (see below - the style conflicts).
+A style is a collection of styling properties like color, indentation, font, etc. Not all properties can be used for all elements. In such a case, they are ignored. For details, see [Element reference](element-reference). Any style can be bound to multiple element types, but each element can use one style only (see below - the style conflicts).
 
 A style can be created from scratch:
 
