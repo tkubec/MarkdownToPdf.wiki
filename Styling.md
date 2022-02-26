@@ -1,4 +1,4 @@
-The styling of a markdown element is based on applied [style](styles.md) and [attributes](attributes.md) within the markdown document.
+The styling of a markdown element is based on applied [style](styles) and [attributes](attributes) within the markdown document.
 
 The styling is applied to any markdown element in the following order:
 
